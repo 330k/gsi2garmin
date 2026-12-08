@@ -233,11 +233,11 @@ def road_tags(p):
     kind, state = sub // 10, sub % 10
     t = {}
     if kind == 1:
-        return None #t['highway'] = 'footway'                # 庭園路
+        t['highway'] = 'footway'                # 庭園路
     elif kind == 2:
-        return None #t['highway'] = 'path'                   # 徒歩道
+        t['highway'] = 'path'                   # 徒歩道
     elif kind == 3:
-        return None #t['highway'] = 'steps'                  # 石段
+        t['highway'] = 'steps'                  # 石段
     else:
         rd, wd = toint(p.get('rdCtg')), toint(p.get('rnkWidth'))
         if toint(p.get('motorway')) == 1 or rd == 3:
