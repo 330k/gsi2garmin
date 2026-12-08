@@ -1,6 +1,6 @@
 # gsi2garmin
 
-国土地理院ベクトルタイル提供実験データからGarminデバイス用の地図(gmapsupp.img)を作成するシェルスクリプト
+国土地理院ベクトルタイル提供実験データからGarminデバイス用の地図(gmapsupp.img)を作成するシェルスクリプトです。
 
 ## 使用法
 
@@ -23,7 +23,7 @@
 
 必要なもの: bash, curl, tar, gzip, python3 (+ python3-venv), java
 
-足りない場合:  sudo apt install curl python3 python3-venv
+足りない場合:  `sudo apt install curl python3 python3-venv`
 
 mkgmap / splitter は自動でダウンロードします
 
@@ -52,5 +52,8 @@ MAX_NODES=600000 JAVA_XMX=32g BUILDINGS=0 CONTOURS=0 ./gsi2garmin.sh -s convert,
 ~~~
 
 ## 出典
+
+本地図データは、国土地理院の「国土地理院ベクトルタイル提供実験」（最適化ベクトルタイル / バイナリベクトルタイル）を加工・編集して作成したものです。
+実験提供データをもとに作成しているため、最新の状況や正確な位置と異なる場合があります。また、国土地理院が作成したものではありません。
 
 * [国土地理院ベクトルタイル提供実験](https://github.com/gsi-cyberjapan/gsimaps-vector-experiment)
